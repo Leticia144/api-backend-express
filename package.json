@@ -1,0 +1,21 @@
+{
+  "name": "api-express-backend",
+  "version": "1.0.0",
+  "description": "API Backend com Express, prisma e Zod",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "prisma",
+    "zod",
+    "mysql"
+  ],
+  "author": "Leticia Santos Costa",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
