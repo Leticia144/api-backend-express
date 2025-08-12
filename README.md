@@ -53,3 +53,17 @@ put = editar dados
 patch =
 delete = 
 
+-Como mudar o formato de importação/exportação de require para import
+(adicionar no package.json a prioridade type: "module")
+-- watch (parametro para rodar um js em modo dev, que permite rodar novamente quando algum arquivo é alterado)
+
+
+sintaxe basica de uma rota da API:
+
+app.post('/produto, (req, res) => {
+    res.json({message: 'Criado com sucesso!'})
+})
+
+- método criar ou inserir: post
+- rota ou endereco: /produto
+- tipo de resposta: json
