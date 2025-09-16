@@ -1,5 +1,11 @@
-export function getProfileById(req, res) {
+import { getById } from "../../models/profileModel.js"
+
+
+
+export const getByIdProfileController = async (req, res) => {
     const id = req.params.id
-    console.log('Foi feito um GET no /GET')
+
+    const result = await getById(+id)
+    
     res.json({message: `Dados do ${id} consultado com sucesso`})
 }

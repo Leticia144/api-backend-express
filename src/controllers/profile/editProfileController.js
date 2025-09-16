@@ -1,9 +1,15 @@
-export function editProfile(req, res) {
+import { update } from "../../models/profileModel.js";
+
+
+export const editProfileController = async (req, res) => {
     const id = req.params.id
-    const dados = req.body
-    console.log(dados)
+    const profile = req.body
+   
+    const result = await update(+id, dados)
+
+
     res.json({
-        message: 'dados atualizados com sucesso',
-        modelo: dados.modelo
+        message: 'Usuário editado com sucesso',
+        profile: dados
     })
 }
